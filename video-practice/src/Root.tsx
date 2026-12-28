@@ -1,6 +1,11 @@
 import {Composition} from 'remotion';
-import {Opening} from './Opening';
+import {Promo} from './Promo';
+import tl from './timeline.json';
 
+const base = {component: Promo, durationInFrames: tl.total, fps: tl.fps, width: 1920, height: 1080};
 export const Root = () => (
-  <Composition id="Opening" component={Opening} durationInFrames={120} fps={30} width={1920} height={1080} />
+  <>
+    <Composition id="Promo" {...base} defaultProps={{narration: true}} />
+    <Composition id="PromoNoVoice" {...base} defaultProps={{narration: false}} />
+  </>
 );

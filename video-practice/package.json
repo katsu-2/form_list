@@ -3,8 +3,10 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio",
-    "sfx": "python3 scripts/make_sfx.py",
-    "render": "remotion render src/index.ts Opening out/opening.mp4 --crf 16"
+    "voice": "scripts/make_voice.sh",
+    "music": "python3 scripts/make_music.py",
+    "render": "remotion render src/index.ts Promo out/promo.mp4 --crf 16",
+    "render:novoice": "remotion render src/index.ts PromoNoVoice out/promo_novoice.mp4 --crf 16"
   },
   "dependencies": {
     "@fontsource/zen-maru-gothic": "6.0.0",
